@@ -8,6 +8,16 @@
 /* rgb(var(--c-xxx) / <alpha-value>), so utilities and opacity         */
 /* modifiers follow the active mode. Switcher: header ThemeSelect.     */
 /* ------------------------------------------------------------------ */
+:root {
+  --s-accent: 108 229 245;
+  --s-accent-raw: 108 229 245;
+  --s-void: 7 9 13;
+  --s-surface: 9 13 20;
+  --s-surface-alt: 14 20 31;
+  --s-ink: 216 226 238;
+  --s-muted: 142 158 179;
+}
+
 :root,
 [data-theme='light'] {
   color-scheme: light;
@@ -43,39 +53,39 @@
   --c-co-cd: 107 99 85;
 }
 
-/* dark: warm near-black, crisp type, light-blue accent */
+/* dark: Obsidian Studio (charcoal basalt void, silver ink, cryo cyan accent) */
 [data-theme='dark'] {
   color-scheme: dark;
-  --c-canvas: 15 14 12;
-  --c-mist: 23 22 19;
-  --c-plate: 198 193 181;
-  --c-charcoal: 9 9 8;
-  --c-snow: 245 243 235;
-  --c-paper: 242 240 231;
-  --c-muted: 165 158 146;
-  --c-green: 156 192 240;
-  --c-green-bright: 182 211 247;
-  --c-green-deep: 108 146 200;
-  --c-green-readable: 169 199 239;
-  --c-sky: 156 192 240;
-  --c-on-accent: 16 15 13;
-  --c-violet: 178 170 152;
-  --c-slate: 170 162 148;
-  --c-neon: 242 240 231;
-  --c-acid: 156 192 240;
-  --c-ink-950: 22 21 18;
-  --c-ink-900: 26 25 21;
-  --c-ink-800: 31 29 25;
-  --c-ink-700: 35 33 28;
-  --c-ink-600: 44 41 35;
-  --c-ink-500: 56 52 44;
-  --c-ink-400: 39 37 31;
+  --c-canvas: 7 9 13;
+  --c-mist: 16 21 30;
+  --c-plate: 184 198 214;
+  --c-charcoal: 5 7 11;
+  --c-snow: 224 234 244;
+  --c-paper: 216 226 238;
+  --c-muted: 142 158 179;
+  --c-green: 108 229 245;
+  --c-green-bright: 146 238 250;
+  --c-green-deep: 64 172 194;
+  --c-green-readable: 108 229 245;
+  --c-sky: 108 229 245;
+  --c-on-accent: 7 9 13;
+  --c-violet: 150 176 204;
+  --c-slate: 142 158 179;
+  --c-neon: 216 226 238;
+  --c-acid: 108 229 245;
+  --c-ink-950: 11 15 22;
+  --c-ink-900: 15 20 29;
+  --c-ink-800: 20 27 38;
+  --c-ink-700: 26 34 48;
+  --c-ink-600: 36 47 64;
+  --c-ink-500: 48 62 84;
+  --c-ink-400: 30 39 54;
   --c-shadow: 0 0 0;
-  --c-hud: 245 243 235;
-  --c-overlay: 245 243 235;
-  --c-hoverline: 245 243 235;
-  --c-glow: 156 192 240;
-  --c-co-cd: 180 171 152;
+  --c-hud: 216 226 238;
+  --c-overlay: 216 226 238;
+  --c-hoverline: 108 229 245;
+  --c-glow: 108 229 245;
+  --c-co-cd: 142 158 179;
 }
 
 /* sepia: warm paper, low blue light — classic reading comfort */

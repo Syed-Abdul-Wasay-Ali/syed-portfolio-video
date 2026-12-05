@@ -52,6 +52,14 @@ export default {
         violet: 'rgb(var(--c-violet) / <alpha-value>)',
         slateAccent: 'rgb(var(--c-slate) / <alpha-value>)',
         acid: 'rgb(var(--c-acid) / <alpha-value>)',
+        // live 3D Studio HUD tokens (driven by src/lib/siteColor.ts)
+        studioAccent: 'rgb(var(--s-accent) / <alpha-value>)',
+        studioAccentRaw: 'rgb(var(--s-accent-raw) / <alpha-value>)',
+        studioVoid: 'rgb(var(--s-void) / <alpha-value>)',
+        studioSurface: 'rgb(var(--s-surface) / <alpha-value>)',
+        studioSurfaceAlt: 'rgb(var(--s-surface-alt) / <alpha-value>)',
+        studioInk: 'rgb(var(--s-ink) / <alpha-value>)',
+        studioMuted: 'rgb(var(--s-muted) / <alpha-value>)',
       },
       fontFamily: {
         // Anton = ultra-condensed grotesque, the title-card face

@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import LinkedInIcon from './LinkedInIcon'
 import GitHubIcon from './GitHubIcon'
 import ThemeSelect from './ThemeSelect'
+import ColorPickerControl from './ColorPickerControl'
+import MusicPlayerControl from './MusicPlayerControl'
 import { LINKEDIN_URL, GITHUB_URL, RESUME_URL } from '../data/social'
 import { useRuntime, useT } from '../data/runtime'
 
@@ -64,8 +66,10 @@ export default function Header() {
       {/* magenta strip */}
       <div aria-hidden="true" className="header-strip absolute inset-x-0 top-0 h-[3px] bg-green" />
       <div className="container-site flex h-14 items-center justify-between">
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5">
           <ThemeSelect />
+          <ColorPickerControl compact />
+          <MusicPlayerControl compact />
         <a href="#/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
           <span aria-hidden="true" className="disc h-2 w-2" />
           <span className="flex flex-col leading-none">
@@ -80,7 +84,13 @@ export default function Header() {
         </div>
 
         {/* desktop nav */}
-        <nav className="hidden items-center gap-4 md:flex">
+        <nav className="hidden items-center gap-2.5 lg:gap-3.5 md:flex">
+          <a
+            href="#/"
+            className="whitespace-nowrap rounded-md border border-green/60 bg-green/10 px-2.5 py-1 font-mono text-[11px] uppercase tracking-wideish text-greenReadable transition-colors hover:bg-green/20"
+          >
+            3D Studio
+          </a>
           {links.map((l) => (
             <a
               key={l.href}
